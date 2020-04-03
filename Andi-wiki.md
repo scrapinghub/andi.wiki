@@ -1,6 +1,6 @@
 Welcome to the andi wiki!
 
-# Release process:
+# Release process
 
 You would need a `bumpversion` package (`pip install bumpversion`).
 
