@@ -1,7 +1,3 @@
-Welcome to the andi wiki!
-
-# Release process
-
 You would need a `bumpversion` package (`pip install bumpversion`).
 
 * Update Changelog (a separate commit / PR)
